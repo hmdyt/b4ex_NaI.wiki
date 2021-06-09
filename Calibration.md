@@ -36,7 +36,7 @@
   - Co_run01, 02
   - 27時間ぐらい測定した
 
-<img src="https://github.com/hmdyt/b4ex_NaI/blob/main/img/calibration/Co_run1%2B2%20area1.svg" alt="A_Co_CE" width="50%" /> <img src="https://github.com/hmdyt/b4ex_NaI/blob/main/img/calibration/Co_run1%2B2%20area4.svg" alt="A_Co_PE" width="50%" />
+<img src="https://github.com/hmdyt/b4ex_NaI/blob/main/img/calibration/Co_run1%2B2%20area1.svg" alt="A_Co_CE" width="50%" /><img src="https://github.com/hmdyt/b4ex_NaI/blob/main/img/calibration/Co_run1%2B2%20area4.svg" alt="A_Co_PE" width="50%" />
 
 <img src="https://github.com/hmdyt/b4ex_NaI/blob/main/img/calibration/Co_run1%2B2%20left%20area4.svg" alt="A_Co_CE_left" width="50%" /><img src="https://github.com/hmdyt/b4ex_NaI/blob/main/img/calibration/Co_run1%2B2%20right%20area4.svg" alt="A_Co_CE_right" width="50%" />
 
