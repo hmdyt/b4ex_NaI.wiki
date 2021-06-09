@@ -1,8 +1,9 @@
 # 測定器A (プラしん)
 
-## compton edgeをerror functionでfittingすることについて
-クライン仁科の公式を参照すると、あんまり良くないと思う。
-が、前回の班のgaussian fittingよリは良くなると考えて採用した。
+- compton edgeをerror functionでfittingすることについて
+
+    クライン仁科の公式を参照すると、あんまり良くないと思う。  
+    が、前回の班のgaussian fittingよリは良くなると考えて採用した。
 
 ## Na
 
